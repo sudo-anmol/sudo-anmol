@@ -1,15 +1,31 @@
-<a href="https://sudo-anmol.github.io/sudo-anmol/"><img src="art/night.webp" width="100%" alt="Anime night scene. A white-haired figure crouches on top of a tall pole, looking down at a city full of lights while small fireworks go off in the distance. Click to hear it."></a>
+<a href="https://sudo-anmol.github.io/sudo-anmol/"><img src="art/night.webp" width="100%" alt="Anime night scene. A white-haired figure crouches on top of a tall pole, looking down at a city full of lights while small fireworks go off in the distance. Click for the song that goes with it."></a>
 
-I climbed up here because everyone down there started to sound the same.
+There was once a town where everyone made things.
 
-It happened slowly. First the machines took the boring parts. Then everything became the boring part. Last week a friend wished me happy birthday in three bullet points and a summary. That's when I ran.
+People painted walls, wrote letters, built strange little machines, and spent entire afternoons making things nobody had asked for.
 
-I'm done with shitty AI slop. Forty thousand lights down there, everyone solving the purpose, nobody living it. Task done. Next task. I waved at a man yesterday and he said "Great question!"
+Then one day, someone invented a machine that could do it all.
 
-Then tonight, [somebody set off a firework](https://sudo-anmol.github.io/sudo-anmol/). Nobody asked for it. It was late, a little crooked, and the most alive thing I'd seen all year. One by one, people came to their windows.
+At first, everyone was delighted. No more struggling with ideas. No more mistakes. No more staring at blank pages. The machine could make a thousand paintings before breakfast.
 
-So that's the cure. Art. It can put a pulse in anything, even the slop.
+Soon, nobody painted anymore.
 
-I'm going back down with a box of matches. If anyone asks you to summarise this, run.
+The baker stopped inventing recipes. The children stopped drawing monsters. The musicians stopped making mistakes. Everything was beautiful, polished, and terribly familiar.
+
+One evening, a little girl painted a blue sun on her bedroom wall. It was crooked, the colours were uneven, and nobody quite understood it.
+
+But she loved it.
+
+And for the first time in years, someone in that town had made something that didn't need to be good to be wonderful.
+
+I suppose that's what I'm looking for.
+
+Not perfection. Not productivity. Not another thousand things.
+
+Just the courage to make something that feels like it came from somewhere real.
+
+I'm a designer, an incurable curious person, and a collector of little ideas.
+
+I'd rather make one strange thing with a heartbeat than a thousand things without one.
 
 <a href="https://sudo-anmol.github.io/sudo-anmol/song.html"><img src="art/song.webp" width="100%" alt="An anime girl with blue hair stares out from a screen full of error pop-ups, and one eye becomes a glowing heart. One pop-up is a music player: in my headphones, Faisal (envelops me) by Fred again.. Click to play."></a>
