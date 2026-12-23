@@ -1,19 +1,11 @@
-<img src="assets/hero.svg" width="100%" alt="Anmol Sahani. Design, AI and code. An anime character with a glowing cybernetic eye in front of a rainy neon city.">
+<img src="art/rooftop.gif" width="100%" alt="Pixel art city at sunset. Someone in a yellow jacket stands on the roof of a bar, looking the wrong way. A small black cat sits right behind them. A police car flies past, then a yellow bike.">
 
-### I'm Anmol. I design things, then build them.
+I came up to this roof to look for my neighbour's cat. That was three years ago.
 
-I work at [amber](https://amberstudent.com), where we help students find a home abroad. I like the space where design, product and engineering blur together, and AI tools are part of how I work every day.
+There's a bar downstairs, so I haven't suffered. The police fly past so often that we nod at each other now. The guy on the yellow bike has nearly taken my head off every eleven seconds since I got here, and I think we're friends.
 
-<img src="assets/manga.svg" width="100%" alt="Manga page in three panels: determined eyes in close-up, the words Ship it, and First principles over templates, clarity out of complexity.">
+My neighbour has stopped asking. I believe they got a fish.
 
-### Now playing
+If you spot the cat, please don't tell me. I'd have to go home.
 
-<a href="https://github.com/sudo-anmol/design-internship"><img src="assets/mission.svg" width="100%" alt="Featured repo: design-internship. A job post you apply to by pull request."></a>
-
-A hiring page that looks like a terminal and takes applications as pull requests. How you handle the PR is part of the application. [See the repo →](https://github.com/sudo-anmol/design-internship)
-
-### Loadout
-
-<img src="assets/loadout.svg" width="100%" alt="Figma, Claude, Cursor, v0, Lovable, pen and paper.">
-
-<img src="assets/footer.svg" width="100%" alt="To be continued.">
+<sub>City by <a href="https://ansimuz.itch.io/warped-city">ansimuz</a>. Cat's whereabouts by nobody.</sub>
