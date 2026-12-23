@@ -1,11 +1,9 @@
-<img src="art/rooftop.gif" width="100%" alt="Pixel art city at sunset. Someone in a yellow jacket stands on the roof of a bar, looking the wrong way. A small black cat sits right behind them. A police car flies past, then a yellow bike.">
+<img src="art/night.webp" width="100%" alt="Anime night scene. A white-haired figure crouches on top of a tall pole, looking down at a city full of lights while small fireworks go off in the distance.">
 
-I came up to this roof to look for my neighbour's cat. That was three years ago.
+I climbed up here to get a better phone signal. That was three hours ago.
 
-There's a bar downstairs, so I haven't suffered. The police fly past so often that we nod at each other now. The guy on the yellow bike has nearly taken my head off every eleven seconds since I got here, and I think we're friends.
+Still no signal, but someone down there is having a very good birthday. I've been clapping after every firework. I don't think they can hear me.
 
-My neighbour has stopped asking. I believe they got a fish.
+Getting up was easy. I'd rather not discuss getting down.
 
-If you spot the cat, please don't tell me. I'd have to go home.
-
-<sub>City by <a href="https://ansimuz.itch.io/warped-city">ansimuz</a>. Cat's whereabouts by nobody.</sub>
+If you're one of those lights, please send a ladder. And some cake.
