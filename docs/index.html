@@ -11,9 +11,9 @@
 *{box-sizing:border-box}
 html,body{margin:0;height:100%;background:#0a1220;color:#f4ecdc;font:600 18px/1.4 Klee,cursive;overflow:hidden}
 video{position:fixed;inset:0;width:100%;height:100%;object-fit:cover;object-position:54% 100%}
-main{position:fixed;left:50%;top:max(5vh,env(safe-area-inset-top));transform:translateX(-50%);width:min(520px,90vw)}
-h1{font:inherit;font-size:clamp(22px,3.4vw,32px);text-align:center;margin:0 0 14px;text-shadow:0 2px 18px #050a14}
-iframe{display:block;border:0;width:100%;height:152px;border-radius:12px}
+#player{position:fixed;top:max(20px,env(safe-area-inset-top));right:max(20px,env(safe-area-inset-right));width:300px;height:80px}
+iframe{display:block;border:0;width:300px;height:80px;border-radius:12px}
+@media(max-width:600px){#player{right:50%;margin-right:-150px}}
 nav{position:fixed;left:0;right:0;bottom:0;display:flex;justify-content:space-between;gap:16px;padding:16px max(24px,env(safe-area-inset-right)) max(16px,env(safe-area-inset-bottom)) max(24px,env(safe-area-inset-left))}
 nav a{color:inherit;text-decoration-color:#f2b84b;text-underline-offset:5px;padding:10px 0;white-space:nowrap;text-shadow:0 1px 8px #050a14,0 0 3px #050a14}
 nav a:hover{color:#f2b84b}nav a:focus-visible{outline:3px solid #f2b84b;outline-offset:3px}
@@ -21,13 +21,28 @@ nav a:hover{color:#f2b84b}nav a:focus-visible{outline:3px solid #f2b84b;outline-
 </head>
 <body>
 <video src="night.mp4" poster="poster.jpg" muted loop autoplay playsinline aria-label="A white-haired figure crouches on a tall pole above a city at night while small fireworks go off."></video>
-<main>
-  <h1>Press play, then look at the sky</h1>
-  <iframe src="https://open.spotify.com/embed/track/3zbKiko8V3u2yn1RcT8xBZ?theme=0" title="Spotify player: Where Our Blue Is by Tatsuya Kitani" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>
-</main>
+<div id="player"><div id="embed"></div></div>
 <nav>
   <a href="https://github.com/sudo-anmol">Climb back down</a>
   <a href="song.html">In my headphones</a>
 </nav>
+<script>
+const TRACK = '3zbKiko8V3u2yn1RcT8xBZ';
+window.onSpotifyIframeApiReady = api => {
+  api.createController(document.getElementById('embed'), { uri: 'spotify:track:' + TRACK, width: 300, height: 80, theme: 'dark' }, player => {
+    // Browsers may refuse sound until the visitor does something, so the first click, tap or key starts it.
+    const start = () => player.play();
+    const stopWaiting = () => { removeEventListener('click', start); removeEventListener('keydown', start); };
+    addEventListener('click', start);
+    addEventListener('keydown', start);
+    player.addListener('playback_update', e => { if (!e.data.isPaused && e.data.position > 0) stopWaiting(); });
+    player.addListener('ready', start);
+  });
+};
+function plainPlayer() {
+  document.getElementById('player').innerHTML = `<iframe src="https://open.spotify.com/embed/track/${TRACK}?theme=0" title="Spotify player: Where Our Blue Is by Tatsuya Kitani" allow="autoplay; encrypted-media"></iframe>`;
+}
+</script>
+<script src="https://open.spotify.com/embed/iframe-api/v1" async onerror="plainPlayer()"></script>
 </body>
 </html>
