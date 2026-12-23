@@ -24,7 +24,7 @@ Not perfection. Not productivity. Not another thousand things.
 
 Just the courage to make something that feels like it came from somewhere real.
 
-I'm a designer, an incurable curious person, and a collector of little ideas.
+I'm a designer, an incurably curious person, and a collector of little ideas.
 
 I'd rather make one strange thing with a heartbeat than a thousand things without one.
 
