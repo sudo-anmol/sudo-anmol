@@ -12,4 +12,4 @@ So that's the cure. Art. It can put a pulse in anything, even the slop.
 
 I'm going back down with a box of matches. If anyone asks you to summarise this, run.
 
-<a href="https://open.spotify.com/track/1uyQNwG1sFl7etjFTEHlQp"><img src="art/listening.svg" width="100%" alt="In my headphones up here: Faisal (envelops me) by Fred again.. Listen on Spotify."></a>
+<a href="https://sudo-anmol.github.io/sudo-anmol/song.html"><img src="art/song.webp" width="100%" alt="An anime girl with blue hair stares out from a screen full of error pop-ups, and one eye becomes a glowing heart. One pop-up is a music player: in my headphones, Faisal (envelops me) by Fred again.. Click to play."></a>

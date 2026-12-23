@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>In my headphones: Faisal (envelops me)</title>
+<meta name="description" content="Faisal (envelops me) by Fred again..">
+<meta name="theme-color" content="#0b070d">
+<style>
+@font-face{font-family:Dot;src:url(dot.woff2) format("woff2");font-display:swap}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:#0b070d;color:#fffaff;font:20px/1.3 Dot,monospace;overflow:hidden}
+video{position:fixed;inset:0;width:100%;height:100%;object-fit:cover;object-position:48% 50%}
+section{position:fixed;right:max(4vw,env(safe-area-inset-right));bottom:max(6vh,env(safe-area-inset-bottom));width:min(460px,92vw);background:#180f1c;border:3px solid #140e28;box-shadow:0 0 34px #f480e266}
+header{background:#fffaff;color:#180f1c;display:flex;justify-content:space-between;align-items:center;height:44px;padding:0 0 0 14px}
+h1{font:inherit;margin:0}
+header a{width:44px;height:44px;display:grid;place-items:center;background:#34183a;color:#f480e2;text-decoration:none}
+header a:hover{background:#f480e2;color:#180f1c}
+a:focus-visible{outline:3px solid #f480e2;outline-offset:3px}
+iframe{display:block;border:0;width:100%;height:152px}
+.p{padding:14px 14px 6px}
+p{margin:0;padding:8px 14px 14px}p a{color:#f480e2;text-underline-offset:4px;display:inline-block;padding:6px 0}
+@media(max-width:600px){section{right:4vw}video{object-position:46% 50%}}
+</style>
+</head>
+<body>
+<video src="song.mp4" poster="song.jpg" muted loop autoplay playsinline aria-label="An anime girl with blue hair and an eye patch stares into the camera while error pop-ups open around her and her eye turns into a glowing heart."></video>
+<section>
+  <header><h1>In my headphones</h1><a href="https://github.com/sudo-anmol" aria-label="Close and go back to the profile">✕</a></header>
+  <div class="p"><iframe src="https://open.spotify.com/embed/track/1uyQNwG1sFl7etjFTEHlQp?theme=0" title="Spotify player: Faisal (envelops me) by Fred again.." allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe></div>
+  <p><a href="./">Listen to the fireworks instead</a></p>
+</section>
+</body>
+</html>
