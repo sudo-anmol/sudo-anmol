@@ -1,5 +1,7 @@
 <a href="https://sudo-anmol.github.io/sudo-anmol/"><img src="art/night.webp" width="100%" alt="Anime night scene. A white-haired figure crouches on top of a tall pole, looking down at a city full of lights while small fireworks go off in the distance. Click for the song that goes with it."></a>
 
+2 AM THOUGHTS HITTING HARDAFAFA
+
 There was once a town where everyone made things.
 
 People painted walls, wrote letters, built strange little machines, and spent entire afternoons making things nobody had asked for.
